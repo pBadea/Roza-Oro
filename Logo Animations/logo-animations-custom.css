@@ -1,0 +1,415 @@
+body{
+color:white;
+text-align:center;
+font-family:sans-serif;
+}
+
+.logo{
+margin-top:50px;
+/* margin-bottom:100px; */
+}
+
+.logo img{
+display:inline-block;
+position:relative;
+}
+
+/* ---------------- */
+/* CUSTOM 1 */
+/* even up odd down */
+/* ---------------- */
+
+.custom1 .letters img:nth-child(odd){
+animation:downAppear 1s ease;
+}
+.custom1 .line{
+animation:leftAppear 2s ease;
+}
+.custom1 .collection{
+animation:rightAppear 2s ease;
+}
+.custom1 .letters img:nth-child(even){
+animation:upAppear 1s ease;
+}
+
+@keyframes upAppear{
+0%{transform:translateY(-200px);opacity:0;}
+100%{transform:translateY(0);opacity:1;}
+}
+
+@keyframes downAppear{
+0%{transform:translateY(200px);opacity:0;}
+100%{transform:translateY(0);opacity:1;}
+}
+
+/* ---------------- */
+/* CUSTOM 2 */
+/* horizontal */
+/* ---------------- */
+
+.custom2 .letters img:nth-child(odd){
+animation:leftAppear 1s ease;
+}
+.custom2 .collection{
+animation:leftAppear 1s ease;
+}
+.custom2 .line{
+animation:rightAppear 1s ease;
+}
+.custom2 .letters img:nth-child(even){
+animation:rightAppear 1s ease;
+}
+
+@keyframes leftAppear{
+0%{transform:translateX(-300px);opacity:0;}
+100%{transform:translateX(0);opacity:1;}
+}
+
+@keyframes rightAppear{
+0%{transform:translateX(300px);opacity:0;}
+100%{transform:translateX(0);opacity:1;}
+}
+
+/* ---------------- */
+/* CUSTOM 3 */
+/* red glow fade */
+/* ---------------- */
+
+.custom3 .rose{
+animation:glowFade 3s ease;
+}
+
+@keyframes glowFade{
+
+0%{
+opacity:0;
+filter:drop-shadow(10px 0 40px rgb(255, 126, 126));
+}
+
+50%{
+opacity:1;
+filter:drop-shadow(10px 0 30px rgb(255, 65, 65));
+}
+
+100%{
+filter:none;
+}
+
+}
+.custom3 .letters, .custom3 .line{
+animation:darkFade 3s ease;
+}
+
+@keyframes darkFade{
+
+0%{
+opacity:0;
+filter:drop-shadow(0 0 30px rgb(68, 68, 68));
+}
+
+50%{
+opacity:1;
+filter:drop-shadow(0 0 30px rgb(0, 0, 0));
+}
+
+100%{
+filter:none;
+}
+
+}
+/* ---------------- */
+/* CUSTOM 4 */
+/* jumping letters */
+/* ---------------- */
+
+.custom4 .letters img{
+animation:jump 0.6s 8 alternate;
+}
+
+.custom4 .line, .custom4 .collection{
+animation:jump-reverse 0.6s 8 alternate;
+}
+@keyframes jump-reverse {
+
+from{transform:translateY(0)}
+to{transform:translateY(10px)}
+
+}
+@keyframes jump{
+
+from{transform:translateY(0)}
+to{transform:translateY(-30px)}
+
+}
+
+/* ---------------- */
+/* CUSTOM 5 */
+/* golden O rings */
+/* ---------------- */
+
+.custom5 .o{
+
+display:none !important; 
+animation-duration: 1s;
+
+}
+.custom5 .o-yellow{
+animation-duration: 1s;
+
+animation:goldGlow 2s infinite alternate;
+display:inline-block !important; 
+}
+
+@keyframes goldGlow{
+
+from{
+display:none; 
+transform:translateY(20px);
+filter:drop-shadow(0 0 2px gold);
+}
+
+to{
+    rotate: 50deg;
+filter:drop-shadow(0 0 10px gold);
+}
+
+}
+
+.custom5 .r, .custom5 .r-lower, .custom5 .z, .custom5 .a, .custom5 .rose, .custom5 .trademark, .custom5 .line, .custom5 .collection{
+opacity:0;
+animation:appear 0.5s forwards;
+}
+
+.custom5 img:nth-child(1){animation-delay:0.8s;}
+.custom5 img:nth-child(2){animation-delay:0.2s;}
+.custom5 img:nth-child(3){animation-delay:0.4s;}
+.custom5 img:nth-child(4){animation-delay:0.6s;}
+.custom5 img:nth-child(5){animation-delay:0.8s;}
+.custom5 img:nth-child(6){animation-delay:1s;}
+.custom5 img:nth-child(7){animation-delay:0.7s;}
+.custom5 img:nth-child(8){animation-delay:1.4s;}
+.custom5 img:nth-child(9){animation-delay:0.9s;}
+.custom5 img:nth-child(10){animation-delay:0.9s;}
+.custom5 img:nth-child(11){animation-delay:0.9s;}
+.custom5 img:nth-child(12){animation-delay:1.9s;}
+
+@keyframes appear{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+
+
+/* ---------------- */
+/* CUSTOM 6 */
+/* spiral appear */
+/* ---------------- */
+
+.custom6 .letters img:nth-child(even){
+animation:spiral 1s ease;
+}
+.custom6 .letters img:nth-child(odd){
+animation:spiral-reverse 1s ease;
+}
+.custom6 .line, .custom6 .collection{
+animation:spiral 1s ease;
+}
+@keyframes spiral{
+0%{
+opacity:0;
+transform:rotate(720deg) scale(0) translateX(200px);
+}
+
+100%{
+opacity:1;
+transform:rotate(0) scale(1) translateX(0);
+}
+
+}
+@keyframes spiral-reverse{
+
+0%{
+opacity:0;
+transform:rotate(-720deg) scale(0) translateX(200px);
+}
+
+100%{
+opacity:1;
+transform:rotate(0) scale(1) translateX(0);
+}
+
+}
+.custom6  line{
+animation:upAppear 1s ease;
+}
+/* ---------------- */
+/* CUSTOM 7 */
+/* line + flower grow */
+/* ---------------- */
+
+.custom7 .line, .custom7 .collection{
+transform-origin:left;
+animation:lineGrow 2s ease;
+}
+.custom7 .letters{
+transform-origin:bottom;
+
+animation:lettersGrow 2s ease;
+}
+.custom7 .rose{
+animation:roseGrow 2s ease;
+}
+
+@keyframes lineGrow{
+
+0%{transform:scaleX(0)}
+100%{transform:scaleX(1)}
+
+}
+
+@keyframes roseGrow{
+
+0%{transform:scale(0)}
+100%{transform:scale(1)}
+
+}
+@keyframes lettersGrow{
+
+0%{transform:scaleY(0)}
+100%{transform:scaleY(1)}
+
+}
+/* ---------------- */
+/* CUSTOM 8 */
+/* Falling Letters */
+/* ---------------- */
+
+.custom8 .letters img{
+animation-name:fall-random;
+animation-fill-mode:forwards;
+}
+.custom8 .line{
+animation:upAppear 1s ease;
+}
+.custom8 .collection {
+animation:downAppear 1s ease;
+
+}
+
+.custom8 .letters img:nth-child(1){animation-duration:1.8s;}
+.custom8 .letters img:nth-child(2){animation-duration:1.1s;}
+.custom8 .letters img:nth-child(3){animation-duration:2.2s;}
+.custom8 .letters img:nth-child(4){animation-duration:1.5s;}
+.custom8 .letters img:nth-child(5){animation-duration:2.4s;}
+.custom8 .letters img:nth-child(6){animation-duration:1.3s;}
+.custom8 .letters img:nth-child(7){animation-duration:1.9s;}
+.custom8 .letters img:nth-child(8){animation-duration:2.6s;}
+.custom8 .letters img:nth-child(9){animation-duration:1.2s;}
+.custom8 .letters img:nth-child(10){animation-duration:2s;}
+.custom8 .letters img:nth-child(11){animation-duration:1.7s;}
+.custom8 .letters img:nth-child(12){animation-duration:2.3s;}
+
+@keyframes fall-random{
+
+0%{
+transform:translateY(-200px) rotate(0deg);
+opacity:0;
+}
+
+20%{
+opacity:1;
+}
+
+100%{
+transform:translateY(0px) rotate(360deg);
+opacity:0.8;
+}
+
+}
+
+@keyframes upAppear{
+0%{transform:translateY(-200px);opacity:0;}
+100%{transform:translateY(0);opacity:1;}
+}
+
+@keyframes downAppear{
+0%{transform:translateY(200px);opacity:0;}
+100%{transform:translateY(0);opacity:1;}
+}
+
+/* ---------------- */
+/* CUSTOM 9 */
+/* random skew */
+/* ---------------- */
+
+.custom9 img{
+animation:skewAppear 1s ease;
+}
+
+@keyframes skewAppear{
+
+0%{
+opacity:0;
+transform:skewX(60deg) translateY(100px);
+}
+
+100%{
+opacity:1;
+transform:skewX(0);
+}
+
+}
+
+/* ---------------- */
+/* CUSTOM 10 */
+/* rose growing */
+/* ---------------- */
+
+.custom10 .rose{
+animation:roseBloom 3s ease;
+}
+.custom10 .line, .custom10 .collection{
+transform-origin:left;
+animation:lineGrow 3s ease;
+}
+@keyframes roseBloom{
+
+0%{
+filter:drop-shadow(0 0 20px rgb(80, 0, 0));
+transform:scale(0.2) rotate(-90deg);
+}
+
+50%{
+filter:drop-shadow(0 0 20px rgb(145, 0, 0));
+transform:scale(0.6) rotate(-30deg);
+
+}
+
+80%{
+transform:scale(1.2);
+opacity:1;
+filter:drop-shadow(0 0 20px rgb(211, 1, 1));
+}
+
+100%{
+transform:scale(1);
+filter:none;
+}
+
+}
+.custom10 .letters{
+transform-origin:bottom;
+animation:lettersGrow 3s ease;
+}
+
+@keyframes lettersGrow{
+0%{transform:scaleY(0)}
+100%{transform:scaleY(1)}
+
+}

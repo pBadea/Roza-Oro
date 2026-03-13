@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logo Animation Playground</title>
+    <link rel="stylesheet" href="./Logo Animations/logo-animations-basic.css">
+    <link rel="stylesheet" href="./Logo Animations/logo-animations-custom.css">
+</head>
+
+<body>
+
+
+    <div>
+        <button onclick="playAnimation('fade')">Fade</button>
+        <button onclick="playAnimation('fall')">Fall</button>
+        <button onclick="playAnimation('grow')">Grow</button>
+        <button onclick="playAnimation('appear')">Appear</button>
+        <button onclick="playAnimation('bounce')">Bounce</button>
+        <button onclick="playAnimation('rotate')">Rotate</button>
+        <button onclick="playAnimation('spin')">Spin</button>
+        <button onclick="playAnimation('wiggle')">Wiggle</button>
+        <button onclick="playAnimation('slide-left')">Slide Left</button>
+        <button onclick="playAnimation('slide-right')">Slide Right</button>
+        <button onclick="playAnimation('zoom-out')">Zoom Out</button>
+        <button onclick="playAnimation('wave')">Wave</button>
+        <button onclick="playAnimation('elastic')">Elastic</button>
+        <button onclick="playAnimation('pulse')">Pulse</button>
+    </div>
+    <br>
+    <div class="controls">
+        <button onclick="playAnimation('custom1')">Custom1</button>
+        <button onclick="playAnimation('custom2')">Custom2</button>
+        <button onclick="playAnimation('custom3')">Custom3</button>
+        <button onclick="playAnimation('custom4')">Custom4</button>
+        <button onclick="playAnimation('custom5')">Custom5</button>
+        <button onclick="playAnimation('custom6')">Custom6</button>
+        <button onclick="playAnimation('custom7')">Custom7</button>
+        <button onclick="playAnimation('custom8')">Custom8</button>
+        <button onclick="playAnimation('custom9')">Custom9</button>
+        <button onclick="playAnimation('custom10')">Custom10</button>
+
+    </div>
+
+    <div class="logo" id="logo">
+
+        <div class="logo-text letters">
+
+            <img height=100 width=100 src="./Logo Animations/letter_R.png"class="r">
+            <img height=50 width=50 src="./Logo Animations/letter_o.png" class="o">
+            <img height=50 width=50 src="./Logo Animations/letter_o_yellow.png" class="o-yellow" style=" display: none;">
+            <img height=50 width=50 src="./Logo Animations/letter_z.png" class="z">
+            <img height=50 width=50 src="./Logo Animations/letter_a.png" class="a">
+            <img height=200 width=200 src="./Logo Animations/roze.png" class="rose">
+            <img height=100 width=100 src="./Logo Animations/letter_o_yellow.png" class="o-yellow" style=" display: none;">
+            <img height=100 width=100 src="./Logo Animations/letter_o.png" class="o">
+            <img height=50 width=50 src="./Logo Animations/letter_r_lower.png" class="r-lower">
+            <img height=50 width=50 src="./Logo Animations/letter_o.png" class="o">
+            <img height=50 width=50 src="./Logo Animations/letter_o_yellow.png" class="o-yellow" style=" display: none;">
+            <img height=30 width=30 src="./Logo Animations/trademark.png" class="trademark">
+
+        </div>
+
+        <div class="logo-text">
+            <img height="50%" width="50%" src="./Logo Animations/line.png" class="line">
+        </div>
+
+        <img height="10%" width="10%" src="./Logo Animations/collection.png" class="collection">
+
+    </div>
+
+
+
+
+
+    <script>
+
+        function playAnimation(type) {
+
+            const logo = document.getElementById("logo");
+
+            logo.classList.remove(
+                "fade", "fall", "grow", "appear",
+                "bounce", "rotate", "spin", "wiggle",
+                "slide-left", "slide-right",
+                "zoom-out", "wave", "elastic", "pulse"
+            );
+
+            void logo.offsetWidth;
+
+            logo.classList.add(type);
+
+        }
+
+
+        function playAnimation(type) {
+
+            const logo = document.getElementById("logo")
+
+            logo.className = "logo"
+            void logo.offsetWidth
+            logo.classList.add(type)
+
+        }
+
+        /* particle ripple for custom8 */
+
+        document.querySelectorAll(".letters img").forEach(el => {
+
+            el.addEventListener("animationstart", () => {
+                if (document.getElementById("logo").classList.contains("custom8")) {
+
+                    let particle = document.createElement("span")
+                    particle.className = "particle"
+                    el.appendChild(particle)
+
+                    setTimeout(() => particle.remove(), 1000)
+
+                }
+            })
+
+        })
+    </script>
+</body>
+
+</html>
